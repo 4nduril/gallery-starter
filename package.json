@@ -6,7 +6,7 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src",
     "build:images:create": "node ./scripts/create-image-data.mjs",
     "build:images:upload": "node ./scripts/upload-images.mjs"
   },
