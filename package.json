@@ -6,7 +6,7 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src",
     "build:images:create": "node ./scripts/create-image-data.mjs",
     "build:images:upload": "node ./scripts/upload-images.mjs"
   },
@@ -15,7 +15,7 @@
     "dotenv": "^16.5.0",
     "easyimage": "^3.1.1",
     "mime-types": "^3.0.1",
-    "next": "15.4.7",
+    "next": "16.5.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-photo-album": "^3.1.0",
@@ -23,14 +23,13 @@
     "zod": "^3.25.64"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^9",
-    "eslint-config-next": "15.4.2",
+    "eslint-config-next": "16.5.1",
     "eslint-config-prettier": "^10.1.5",
     "prettier": "^3.6.2",
     "tailwindcss": "^4",
